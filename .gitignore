@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+functions/node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment files — NEVER commit these
+.env
+.env.local
+.env*.local
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# OS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import sys, json; data = json.load\\(sys.stdin\\); print\\(data[0][''text'']\\)\")",
+      "Bash(node --version)",
+      "Bash(npm --version)",
+      "Bash(firebase --version)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(npm install)",
+      "Bash(openssl rand -base64 32)",
+      "Bash(npx firebase --version)",
+      "Bash(npx tsc --noEmit)"
+    ]
+  }
+}
